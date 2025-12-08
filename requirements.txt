@@ -1,1 +1,2 @@
-mplsoccer
+mplsoccer==1.6.1
+ipykernel==7.1.0
